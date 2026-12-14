@@ -119,5 +119,10 @@ print(String1[3:-3])
 
 **Remember:** To create an empty set, use `set()`. Empty braces `{}` create a dictionary.
 
+```
+# to reverse
+myString = 'test'
+
+print (myString[::-1])
 
 ```
