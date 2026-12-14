@@ -47,3 +47,17 @@ users.sort(key=lambda user: user["age"])
 # [{'name': 'Bob', 'age': 25}, {'name': 'Alice', 'age': 30}]
 Use code with caution.
 For additional examples and multi-level sorting techniques, see the official Python Sorting Techniques Documentation or GeeksforGeeks' Python List Sorting Guide. [1] (https://www.geeksforgeeks.org/python/sort-a-list-in-python/), [2] (https://docs.python.org/3/howto/sorting.html)
+
+
+## Adding lists
+```
+matrixA = [[1,2,3,4],[5,6,7,8],[9,10,11,12]]
+matrixB = [ [10,12,13,14],
+            [15,16,17,18],
+            [19,20,21,22] ]
+matrixC = matrixA + matrixB # Adding matrix A and matrix B
+ 
+print("Matrix:",matrixA)
+print("Matrix:",matrixB)
+print("Matrix:",matrixC)
+```
