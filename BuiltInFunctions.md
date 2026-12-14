@@ -13,6 +13,14 @@ print (divmod(13 , 4))
 q , r = divmod(13 , 4)
 print('Quotient:',q)
 print('Remainder:',r)
+```
 
 
+```
+# The reversed() function is used to access the elements of a list or string in reverse order. The result of this function can be accessed with the help of a loop.
+
+for a in reversed([1,2,3]):
+   print(a)
+for b in reversed("nib"):
+   print(b)
 ```
