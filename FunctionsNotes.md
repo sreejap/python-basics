@@ -24,3 +24,7 @@ print_planet()
 # The change_planet function modifies the global variable planet after declaring it as global within the function. This change is reflected when print_planet is called again, demonstrating how the global variable can be accessed and modified from anywhere in the program.
 
 ```
+
+- Mutable data types - lists, dictionaries and sets
+- Immutable data types - tuples and strings
+
