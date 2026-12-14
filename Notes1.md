@@ -1,5 +1,7 @@
 ## **AI study notes**
 
+## Tutorials - https://www.learnpython.org/
+
 Python has many functions, and each function defines its own parameters. There is no single universal list of keyword parameters.
 
 A **keyword argument** is an argument passed to a function using its parameter name.
