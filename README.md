@@ -79,7 +79,7 @@ Output:
 This is a very useful pattern for coding interviews.
 
 
-## **5. Ways to initialize python strings **
+## **5. Ways to initialize python strings**
 
 ```
 String1 = 'String1 in Single Quotes'
