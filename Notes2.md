@@ -47,7 +47,3 @@ users.sort(key=lambda user: user["age"])
 # [{'name': 'Bob', 'age': 25}, {'name': 'Alice', 'age': 30}]
 Use code with caution.
 For additional examples and multi-level sorting techniques, see the official Python Sorting Techniques Documentation or GeeksforGeeks' Python List Sorting Guide. [1] (https://www.geeksforgeeks.org/python/sort-a-list-in-python/), [2] (https://docs.python.org/3/howto/sorting.html)
-If you are working with a specific data structure, share:
-• Your list contents (strings, dictionaries, custom objects, nested lists)
-• The sorting rules (multiple criteria, handling None values, natural number sorting)
-I can write the exact sorting snippet for your use case.
