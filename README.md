@@ -101,4 +101,8 @@ String4 = '''String4  Three quotes
          multi-line'''
 print(String4)
 
+print("Characters between 3rd and 3rd-last index: ")
+print(String1[3:-3])
+
+
 ```
