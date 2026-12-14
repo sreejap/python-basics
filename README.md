@@ -103,6 +103,21 @@ print(String4)
 
 print("Characters between 3rd and 3rd-last index: ")
 print(String1[3:-3])
+```
+
+## **6. To initialize other datatypes**
+
+
+| Constructor | Literal | Data type  |
+| ----------- | ------- | ---------- |
+| `str()`     | `""`    | String     |
+| `list()`    | `[]`    | List       |
+| `dict()`    | `{}`    | Dictionary |
+| `tuple()`   | `()`    | Tuple      |
+| `set()`     | —       | Set        |
+| `int()`     | `0`     | Integer    |
+
+**Remember:** To create an empty set, use `set()`. Empty braces `{}` create a dictionary.
 
 
 ```
