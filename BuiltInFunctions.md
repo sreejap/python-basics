@@ -24,3 +24,10 @@ for a in reversed([1,2,3]):
 for b in reversed("nib"):
    print(b)
 ```
+
+## Sorting
+
+```
+The ASCII codes of capital 
+A − Z are  65 − 90 , respectively. The ASCII codes of lowercase a − z are  97 − 122 , respectively. Therefore, the capital letters are listed before lowercase letters. Thus, uppercase  Z is smaller than lowercase  a .
+```
