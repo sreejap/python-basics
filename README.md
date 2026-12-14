@@ -17,7 +17,12 @@ A **keyword argument** is an argument passed to a function using its parameter n
 | `sum()`       | `start`                       | `sum(nums, start=10)`        |
 | `zip()`       | `strict`                      | `zip(a, b, strict=True)`     |
 
-These are particularly useful for your coding assessment.
+These are particularly useful for coding assessment.
+
+
+```
+print (a, end=' ') ## prints value a and appends a space
+```
 
 ## **2. Positional vs. keyword arguments**
 
